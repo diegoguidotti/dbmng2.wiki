@@ -16,3 +16,8 @@ Welcome to the dbmng2 wiki!
 # aParam
 
 * **hide_label**: true/false
+* user_function: array ({inline:1, upd:1, del:1, ins:1})
+  * inline true/false : enable inline editing button
+  * upd true/false : enable update button
+  * del true/false : enable delete button
+  * ins true/false : enable insert button
