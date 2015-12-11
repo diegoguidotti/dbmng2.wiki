@@ -2,7 +2,7 @@ Welcome to the dbmng2 wiki!
 
 # Field attributes:
 * **label**: Label of the field (mandatory)
-* **type**:  varchar, date, integer (mandatory)
+* **type**:  varchar, date, int (mandatory)
 * **widget**: type of widgets:
   * _select_: dropdown selection
   * _checkbox_: checkbox selection
