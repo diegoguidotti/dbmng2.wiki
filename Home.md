@@ -15,7 +15,6 @@ Welcome to the dbmng2 wiki!
 
 # aParam
 
-* **hide_label**: true/false
 * **user_function**: array ({inline:1, upd:1, del:1, ins:1})
   * **inline** true/false : enable inline editing button
   * **upd** true/false : enable update button
@@ -27,3 +26,5 @@ Welcome to the dbmng2 wiki!
   * btn_delete
   * btn_save
   * table_class
+* **hide_label**: true/false
+* **hide_placeholder**: true/false (default false, can hide pkaceholder if the label is hidden)
