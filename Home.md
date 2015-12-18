@@ -13,7 +13,7 @@ Welcome to the dbmng2 wiki!
 
 
 
-# aParam
+# aParam (js)
 
 * **user_function**: array ({inline:1, upd:1, del:1, ins:1})
   * **inline** true/false : enable inline editing button
@@ -28,3 +28,10 @@ Welcome to the dbmng2 wiki!
   * table_class
 * **hide_label**: true/false
 * **hide_placeholder**: true/false (default false, can hide pkaceholder if the label is hidden)
+
+# aParam (php)
+
+* **tbl_order**: the sql string containing the ordr by statement (es. "field1. field2 desc")
+* **filter**: associative array containing the field (as a key) and the required value (as a value); it filters select, update, delete and insert (does not allow to perform operation using different values then the filtered one)
+* **access**
+
