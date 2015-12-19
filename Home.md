@@ -5,6 +5,8 @@ Welcome to the dbmng2 wiki!
 * **type**:  varchar, date, int (mandatory)
 * **widget**: type of widgets:
   * _select_: dropdown selection
+  * _password_: Password input
+  * _hidden_: Hidden input (to store field that cannot be edited (e.g. keys, filters etc...))
   * _checkbox_: checkbox selection
 * **readonly**: true/false editable field
 * **nullable**: true/false required field
