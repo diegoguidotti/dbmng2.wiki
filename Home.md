@@ -22,6 +22,7 @@ Welcome to the dbmng2 wiki!
   * **upd** true/false : enable update button
   * **del** true/false : enable delete button
   * **ins** true/false : enable insert button
+  * **custom_user_function**: a function(data, method); if return true disable the button for that specific data and method (insert, update, delete, custom_function name)
 * **ui**: 
   * btn_edit {label:'Modifica', class: 'btn-success', icon: 'fa fa-pencil'},
   * btn_edit_inline
@@ -35,5 +36,8 @@ Welcome to the dbmng2 wiki!
 
 * **tbl_order**: the sql string containing the ordr by statement (es. "field1. field2 desc")
 * **filter**: associative array containing the field (as a key) and the required value (as a value); it filters select, update, delete and insert (does not allow to perform operation using different values then the filtered one)
-* **access**
+* **table_extension**: array to extend the data of the select with custom data
+  *sql* the query to extend the data
+  *field_name* the name of the field in the resulting data (default more_data)
+* **access** the method  if the user roles allow each type of method
 
