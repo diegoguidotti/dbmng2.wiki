@@ -37,7 +37,16 @@ Welcome to the dbmng2 wiki!
 * **crud_success**: allow to attach a function that will be executed after each crud operation (insert, update, delete)
 * **form_ready**: allow to attach a function that will be executed when the form will be ready.
 ```js
-    var crud = new Dbmng.Crud( ..., form_ready: function(method,form){console.log(method);console.log(form);}, ...);
+    var crud = new Dbmng.Crud( ..., 
+      crud_success: function(method, data){
+        console.log(method);
+        console.log(data);
+      }, 
+      form_ready: function(method,form){
+        console.log(method);
+        console.log(form);
+      }, 
+   ...);
 ```
 # aParam (php)
 
