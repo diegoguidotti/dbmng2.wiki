@@ -32,6 +32,11 @@ Welcome to the dbmng2 wiki!
 * **hide_label**: true/false
 * **hide_placeholder**: true/false (default false, can hide pkaceholder if the label is hidden)
 
+# Crud (js) options
+
+* **crud_success**: allow to attach a function that will be executed after each crud operation (insert, update, delete)
+* **form_ready**: allow to attach a function that will be executed when the form will be ready
+
 # aParam (php)
 
 * **tbl_order**: the sql string containing the ordr by statement (es. "field1. field2 desc")
