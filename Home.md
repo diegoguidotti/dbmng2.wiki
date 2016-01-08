@@ -35,7 +35,8 @@ Welcome to the dbmng2 wiki!
 # Crud (js) options
 
 * **crud_success**: allow to attach a function that will be executed after each crud operation (insert, update, delete)
-* **form_ready**: allow to attach a function that will be executed when the form will be ready
+* **form_ready**: allow to attach a function that will be executed when the form will be ready. 
+`var crud = new Dbmng.Crud( ..., form_ready: function(method,form){console.log(method);console.log(form);}, ...);`
 
 # aParam (php)
 
@@ -45,4 +46,3 @@ Welcome to the dbmng2 wiki!
   *sql* the query to extend the data
   *field_name* the name of the field in the resulting data (default more_data)
 * **access** the method  if the user roles allow each type of method
-
