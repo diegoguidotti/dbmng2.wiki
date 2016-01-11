@@ -16,6 +16,7 @@ For some widget some attribute must be defined:
 * **AutocompleteWidget**:
   * _autocomplete_url_: the api url
   * _autocomplete_fieldname_: the name of the field that should be showed
+  * _autocomplete_key_: the key field that the system use to store the data in the db
   * _not_found_ (optional): message to be showed if no item are available
 
 # aParam (js)
