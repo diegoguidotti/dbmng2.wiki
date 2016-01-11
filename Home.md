@@ -12,9 +12,11 @@ Welcome to the dbmng2 wiki!
 * **nullable**: true/false required field
 * **voc_val**: if the select widget is selected define the key/value options
 
-
-
-
+For some widget some attribute must be defined:
+* **AutocompleteWidget**:
+  * autocomplete_url: the api url
+  * autocomplete_fieldname: the name of the field that should be showed
+  * not_found (optional): message to be showed if no item are available
 # aParam (js)
 
 * **user_function**: array ({inline:1, upd:1, del:1, ins:1})
