@@ -18,6 +18,8 @@ For some widget some attribute must be defined:
   * _autocomplete_fieldname_: the name of the field that should be showed
   * _autocomplete_key_: the key field that the system use to store the data in the db
   * _not_found_ (optional): message to be showed if no item are available
+* **DateWidget**:
+  * _date_format_view_: (optional, needs jQueryUI) the date format that will be used in the field visualization (default dd-mm-yy)
 
 # aParam (js)
 
