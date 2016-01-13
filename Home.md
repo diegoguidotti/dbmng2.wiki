@@ -20,6 +20,14 @@ For some widget some attribute must be defined:
   * _not_found_ (optional): message to be showed if no item are available
 * **DateWidget**:
   * _date_format_view_: (optional, needs jQueryUI) the date format that will be used in the field visualization (default dd-mm-yy)
+* **FileWidget**:
+  * _url_: the api url
+  * _path_file_: the path where the file will be uploaded
+  * _class_: the class for the button
+  * _add_icon_: the icon for the add button
+  * _remove_icon_: the icon for the remove button
+  * _label_file_: the label for the button
+  * _uploading_text_: the text that will be showed during the file upload
 
 # aParam (js)
 
