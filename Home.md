@@ -45,6 +45,7 @@ For some widget some attribute must be defined:
   * table_class
 * **hide_label**: true/false
 * **hide_placeholder**: true/false (default false, can hide pkaceholder if the label is hidden)
+* **template_form**: an optional way to define an html text to be used as form input/update template. insert in any element of the form a data-content attributes with the name of the field. DBMNG2 will append to the container the widget form. Ex. a <div data-content='author'></div> will contain the widget of the "author" field
 
 # Crud (js) options
 
