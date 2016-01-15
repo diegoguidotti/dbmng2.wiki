@@ -10,6 +10,7 @@ Welcome to the dbmng2 wiki!
   * _checkbox_: checkbox selection
 * **readonly**: true/false editable field
 * **nullable**: true/false required field
+* **validator**: to be used to validate some specific field. Allowed value: email, url, ip.
 * **voc_val**: if the select widget is selected define the key/value options
 
 For some widget some attribute must be defined:
