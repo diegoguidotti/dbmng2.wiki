@@ -29,6 +29,8 @@ For some widget some attribute must be defined:
   * _remove_icon_: the icon for the remove button
   * _label_file_: the label for the button
   * _uploading_text_: the text that will be showed during the file upload
+  * _mime_types_: allow to define the file the the widget accept - default: images, text, pdf
+  * _size_bytes_: allow to define the max dimension the widget accept - default: 20 Mb
 
 # aParam (js)
 
