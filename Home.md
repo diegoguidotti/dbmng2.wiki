@@ -42,9 +42,9 @@ For some widget some attribute must be defined:
   * **ins** true/false : enable insert button
   * **custom_user_function**: a function(data, method); if return true disable the button for that specific data and method (insert, update, delete, custom_function name)
 * **ui**: 
-  * btn_edit {label:'Modifica', class: 'btn-success', icon: 'fa fa-pencil'},
+  * btn_edit {label:'Edit', class: 'btn-success', icon: 'fa fa-pencil'},
   * btn_edit_inline
-  * btn_delete
+  * btn_delete {label:'Delete', icon:'fa fa-trash', confirm_message: '<_your_message_>'}
   * btn_save
   * table_class
 * **hide_label**: true/false
