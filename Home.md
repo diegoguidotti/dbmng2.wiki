@@ -34,7 +34,7 @@ For some widget some attribute must be defined:
 
 # aParam (js)
 
-* **search**: an object with key/value parameters to filter the search (e.g. filter: {'sex':'F'} filters only records where sex='F')
+* **search**: an object with key/value parameters to filter the search (e.g. search: {'sex':'F'} filters only records where sex='F')
 * **user_function**: array ({inline:1, upd:1, del:1, ins:1})
   * **inline** true/false : enable inline editing button
   * **upd** true/false : enable update button
