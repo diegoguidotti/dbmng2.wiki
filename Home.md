@@ -66,7 +66,7 @@ For some widget some attribute must be defined:
         console.log(method);
         console.log(form);
       }, 
-      form_ready: function(cData){
+      prepare_cdata: function(cData){
         console.log(cData);
       }, 
    ...);
