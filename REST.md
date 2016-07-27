@@ -18,3 +18,5 @@ Another way to execute the rest is the following one
     $api = new Api($dbmng);
     $api->exeRest($router);
 ```
+
+IMPORTANT: if you define an alias for a particular table you must use the alias for to call the API
