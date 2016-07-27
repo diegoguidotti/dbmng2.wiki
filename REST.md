@@ -21,7 +21,7 @@ Another way to execute the rest is the following one
 
 IMPORTANT: if you define an alias for a particular table you must use the alias for to call the API
 
-# aParam (php)
+# aParam
 * **tbl_order**: the sql string containing the ordr by statement (es. "field1. field2 desc")
 * **filters**: associative array containing the field (as a key) and the required value (as a value); it filters select, update, delete and insert (does not allow to perform operation using different values then the filtered one)
 * **table_extension**: array to extend the data of the select with custom data
