@@ -32,11 +32,11 @@ IMPORTANT: if you define an alias for a particular table you must use the alias 
 'access' is a variable in aParam that can be configured to grant the roles for each methods (select, insert, update and delete):
 
 ```php
-    {  'access': {    'select': ['*'], // all the role can execute the select
-                      'insert': ['registered user'], // all registered user can execute insert   
-                      'update': ['registered user'], // all registered user can execute update   
-                      'delete': ['administrator']  // administrator user can execute delete
-                  }
+    {'access': {'select': ['*'], // all the role can execute the select
+                'insert': ['registered user'], // all registered user can execute insert   
+                'update': ['registered user'], // all registered user can execute update   
+                'delete': ['administrator']  // administrator user can execute delete
+               }
     }
 ```
 It is possible to define for each method (select, insert, update and delete) different roles:
