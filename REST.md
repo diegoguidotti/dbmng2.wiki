@@ -28,3 +28,14 @@ IMPORTANT: if you define an alias for a particular table you must use the alias 
   *sql* the query to extend the data
   *field_name* the name of the field in the resulting data (default more_data)
 * **access** the method  if the user roles allow each type of method
+
+access is a variable in aParam that can be configured in different way:
+
+```php
+    {  'access': {    'select': ['administrator'],    
+                      'insert': ['administrator'],    
+                      'update': ['administrator'],    
+                      'delete': ['administrator']  
+                  }
+    }
+```
