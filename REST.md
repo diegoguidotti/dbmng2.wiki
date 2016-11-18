@@ -29,13 +29,17 @@ IMPORTANT: if you define an alias for a particular table you must use the alias 
   *field_name* the name of the field in the resulting data (default more_data)
 * **access** the method  if the user roles allow each type of method
 
-access is a variable in aParam that can be configured in different way:
+'access' is a variable in aParam that can be configured to grant the roles for each methods (select, insert, update and delete):
 
 ```php
-    {  'access': {    'select': ['administrator'],    
-                      'insert': ['administrator'],    
-                      'update': ['administrator'],    
-                      'delete': ['administrator']  
+    {  'access': {    'select': ['*'], // all the role can execute the select
+                      'insert': ['registered user'], // all registered user can execute insert   
+                      'update': ['registered user'], // all registered user can execute update   
+                      'delete': ['administrator']  // administrator user can execute delete
                   }
     }
 ```
+It is possible to define for each method (select, insert, update and delete) different roles:
+* administrator
+* registered user
+* * (all the roles)
