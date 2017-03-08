@@ -31,6 +31,12 @@ For some widget some attribute must be defined:
   * _uploading_text_: the text that will be showed during the file upload
   * _mime_types_: allow to define the file the the widget accept - default: images, text, pdf
   * _size_bytes_: allow to define the max dimension the widget accept - default: 20 Mb
+* **SelectNM Widget**:
+  * _out_type_: allow to define the widget output: select (default value) or checkbox
+  * _table_nm_: the table NM
+  * _field_nm_: the field NM
+  * _search_nm_: allow to add a text input before the items to search and filter it (available only if out_type=checkbox)
+  * _search_nm_placeholder_: allow to assign a placeholder to text input
 
 # aParam (js)
 
