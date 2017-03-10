@@ -62,6 +62,7 @@ For some widget some attribute must be defined:
 * **crud_success**: allow to attach a function that will be executed after each crud operation (insert, update, delete)
 * **form_ready**: allow to attach a function that will be executed when the form will be ready.
 * **table_ready**: allow to attach a function that will be executed after the table render.
+* **form_validation**: allow to attach a function that will be executed before submit the data.
 * **prepare_cdata**: allow to attach a function that modifies the arrays before the table render (e.g. to sort by cData instead of aData).
 ```js
     var crud = new Dbmng.Crud( ..., 
@@ -75,6 +76,9 @@ For some widget some attribute must be defined:
       }, 
       table_ready: function(){
         // it is possible for example to hide columns
+      }, 
+      form_validation: function(){
+        // it is possible to validate the form before submit it
       }, 
       prepare_cdata: function(cData){
         console.log(cData);
