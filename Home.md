@@ -82,6 +82,7 @@ For some widget some attribute must be defined:
       }, 
       prepare_cdata: function(cData){
         console.log(cData);
+        return cData;
       }, 
    ...);
 ```
