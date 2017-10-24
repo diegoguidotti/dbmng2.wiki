@@ -43,3 +43,23 @@ It is possible to define for each method (select, insert, update and delete) dif
 * administrator
 * registered user
 * * (all the roles)
+
+# How to use 
+**Establish the connection:**
+```php
+$db = DB::createDb($DB_DSN, $DB_USER, $DB_PASSWD );
+```
+**Select:**
+```php
+$aRet = $db->select("select * from table_name", array());
+$aRet = $db->select("select * from table_name where id = :id", array(':id' => 1));
+```
+**Insert:**
+```php
+// For Mysql
+$aRet = $db->select("insert into table_name (field1, field2) values (:field1, :field2)", array(':field1' => 1, ':field2' => 'foo'));
+
+// For PostgreSQL: adding the name of the sequence
+$aRet = $db->select("insert into table_name (field1, field2) values (:field1, :field2)", array(':field1' => 1, ':field2' => 'foo'), 'table_name_id_table_name_seq');
+```
+
