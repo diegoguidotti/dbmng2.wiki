@@ -59,20 +59,23 @@ For some widget some attribute must be defined:
 
 # Crud (js) options
 
-* **crud_success**: allow to attach a function that will be executed after each crud operation (insert, update, delete)
-* **form_ready**: allow to attach a function that will be executed when the form will be ready.
-* **table_ready**: allow to attach a function that will be executed after the table render.
-* **form_validation**: allow to attach a function that will be executed before submit the data.
-* **prepare_cdata**: allow to attach a function that modifies the arrays before the table render (e.g. to sort by cData instead of aData).
+* **crud_success**: allows to attach a function that will be executed after each crud operation (insert, update, delete)
+* **form_ready**: allows to attach a function that will be executed when the form will be ready.
+* **table_ready**: allows to attach a function that will be executed after the table render.
+* **table_success**: allows to get the raw data to perform other activities (i.e. show charts).
+* **form_validation**: allows to attach a function that will be executed before submit the data.
+* **prepare_cdata**: allows to attach a function that modifies the arrays before the table render (e.g. to sort by cData instead of aData).
+* **crud_delete**: allows to personalize the error message to the user. If not defined the crud return the error message coming from the database 
+* **crud_insert**: allows to personalize the error message to the user. If not defined the crud return the error message coming from the database 
+* **crud_update**: allows to personalize the error message to the user. If not defined the crud return the error message coming from the database 
+
 ```js
     var crud = new Dbmng.Crud( ..., 
       crud_success: function(method, data){
-        console.log(method);
-        console.log(data);
+        console.log(method,data);
       }, 
       form_ready: function(method,form){
-        console.log(method);
-        console.log(form);
+        console.log(method,form);
       }, 
       table_ready: function(){
         // it is possible for example to hide columns
@@ -83,6 +86,18 @@ For some widget some attribute must be defined:
       prepare_cdata: function(cData){
         console.log(cData);
         return cData;
+      }, 
+      crud_delete: function(method, data){
+        console.log(method,data);
+        // It is possible to intercept and rewrite the error coming from the db engine 
+      }, 
+      crud_insert: function(method, data){
+        console.log(method,data);
+        // It is possible to intercept and rewrite the error coming from the db engine 
+      }, 
+      crud_update: function(method, data){
+        console.log(method,data);
+        // It is possible to intercept and rewrite the error coming from the db engine 
       }, 
    ...);
 ```
