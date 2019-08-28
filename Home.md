@@ -80,6 +80,10 @@ For some widget some attribute must be defined:
       table_ready: function(){
         // it is possible for example to hide columns
       }, 
+      table_success: function(data){
+        console.log(data);
+        // it is possible for example to manage raw data to print/show chart
+      }, 
       form_validation: function(){
         // it is possible to validate the form before submit it
       }, 
