@@ -105,3 +105,28 @@ For some widget some attribute must be defined:
       }, 
    ...);
 ```
+# external_widget
+It is possible to add extra fields to the aForm fields object 
+
+In the crud success method, before creating table it is simply to add the line like in the following example:
+```js
+   ...
+   success: function(obj){
+     obj.aForm.fields.new_field = {label: 'new field', external_widget: NewField, skip_in_form:true};
+     obj.createTable({
+        div_id:'#'+div_id,
+     });
+   }
+```
+
+Before the Crud, defining the NewField as extend of the AbstractWidget like in the example:
+```js
+  var NewField=Dbmng.AbstractWidget.extend({
+    convert2html: function(val, data) {
+      var ret = "<div>";
+      ret += "foo " + data.id;
+      return ret;
+    },
+  });
+
+``` 
